@@ -1,0 +1,57 @@
+<odoo>
+  <record id="view_academic_student_form_integration" model="ir.ui.view">
+    <field name="name">academic.student.form.integration</field>
+    <field name="model">academic.student</field>
+    <field name="inherit_id" ref="academic_records.view_academic_student_form"/>
+    <field name="arch" type="xml">
+      <field name="email" position="after"><field name="partner_id" readonly="1"/></field>
+    </field>
+  </record>
+  <record id="view_academic_professor_form_integration" model="ir.ui.view">
+    <field name="name">academic.professor.form.integration</field>
+    <field name="model">academic.professor</field>
+    <field name="inherit_id" ref="academic_records.view_academic_professor_form"/>
+    <field name="arch" type="xml">
+      <field name="email" position="after">
+        <field name="partner_id" readonly="1"/>
+        <field name="employee_id" readonly="1"/>
+      </field>
+    </field>
+  </record>
+  <record id="view_academic_module_form_integration" model="ir.ui.view">
+    <field name="name">academic.module.form.integration</field>
+    <field name="model">academic.module</field>
+    <field name="inherit_id" ref="academic_records.view_academic_module_form"/>
+    <field name="arch" type="xml">
+      <field name="professor_id" position="after"><field name="elearning_channel_id" readonly="1"/></field>
+    </field>
+  </record>
+  <record id="view_academic_assessment_list_integration" model="ir.ui.view">
+    <field name="name">academic.assessment.list.integration</field>
+    <field name="model">academic.assessment</field>
+    <field name="inherit_id" ref="academic_records.view_academic_assessment_list"/>
+    <field name="arch" type="xml">
+      <field name="code" position="after"><field name="calendar_event_id" readonly="1"/></field>
+    </field>
+  </record>
+  <record id="view_slide_channel_form_integration" model="ir.ui.view">
+    <field name="name">slide.channel.form.integration</field>
+    <field name="model">slide.channel</field>
+    <field name="inherit_id" ref="website_slides.view_slide_channel_form"/>
+    <field name="arch" type="xml">
+      <xpath expr="//notebook" position="inside">
+        <page string="ENSIASD" name="ensiasd_academic">
+          <group><field name="academic_module_id"/></group>
+        </page>
+      </xpath>
+    </field>
+  </record>
+  <record id="view_calendar_event_form_integration" model="ir.ui.view">
+    <field name="name">calendar.event.form.integration</field>
+    <field name="model">calendar.event</field>
+    <field name="inherit_id" ref="calendar.view_calendar_event_form"/>
+    <field name="arch" type="xml">
+      <field name="name" position="after"><field name="academic_assessment_id" readonly="1"/></field>
+    </field>
+  </record>
+</odoo>

@@ -1,0 +1,9 @@
+Introduction aux réseaux informatiques
+
+Un réseau informatique relie des équipements afin qu'ils puissent échanger des données et partager des services. Les hôtes communiquent en suivant des protocoles définis.
+
+Une adresse IPv4 comporte 32 bits, généralement écrits en quatre octets décimaux. Un masque de sous-réseau sépare la partie réseau de la partie hôte. Pour un préfixe /24, les 24 premiers bits désignent le réseau.
+
+Le modèle TCP/IP comprend les couches accès réseau, Internet, transport et application. IP assure l'adressage et l'acheminement sans garantir la livraison. TCP fournit un transport fiable et ordonné; UDP privilégie un échange plus léger sans garantie de livraison.
+
+À retenir : un routeur transmet les paquets entre réseaux; un commutateur relie principalement des équipements d'un même réseau local. DNS associe un nom de domaine à une adresse IP.

@@ -1,0 +1,8 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_academic_program_system,academic.program system,model_academic_program,base.group_system,1,1,1,1
+access_academic_professor_system,academic.professor system,model_academic_professor,base.group_system,1,1,1,1
+access_academic_student_system,academic.student system,model_academic_student,base.group_system,1,1,1,1
+access_academic_module_system,academic.module system,model_academic_module,base.group_system,1,1,1,1
+access_academic_schedule_system,academic.schedule system,model_academic_schedule,base.group_system,1,1,1,1
+access_academic_assessment_system,academic.assessment system,model_academic_assessment,base.group_system,1,1,1,1
+access_academic_grade_system,academic.grade system,model_academic_grade,base.group_system,1,1,1,1

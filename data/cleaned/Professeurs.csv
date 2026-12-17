@@ -1,0 +1,9 @@
+ID_Professeur,Nom,Prenom,Email,Telephone,Specialite,Modules_Enseignes,Statut,Ligne_Source
+P001,El Idrissi,Amal,amal.elidrissi@ensiasd.invalid,06 00 00 01 01,Algorithmique et structures de données,GI101,Actif,2
+P002,Benali,Youssef,youssef.benali@ensiasd.invalid,06 00 00 01 02,Programmation Python,GI102; DS103,Actif,3
+P003,Ait Lahcen,Salma,salma.aitlahcen@ensiasd.invalid,06 00 00 01 03,Mathématiques et statistiques,GI103; DS102,Actif,4
+P004,Berrada,Karim,karim.berrada@ensiasd.invalid,06 00 00 01 04,Bases de données,GI104; DS106,Actif,5
+P005,Ouhajji,Nadia,nadia.ouhajji@ensiasd.invalid,06 00 00 01 05,Architecture et visualisation,GI105; DS105,Actif,6
+P006,Chafik,Mehdi,mehdi.chafik@ensiasd.invalid,,Réseaux informatiques,GI106,Actif,7
+P007,El Mernissi,Laila,laila.elmernissi@ensiasd.invalid,06 00 00 01 07,Science des données,DS101,Actif,8
+P008,Ziani,Omar,omar.ziani@ensiasd.invalid,06 00 00 01 08,Algèbre linéaire,DS104,Actif,9

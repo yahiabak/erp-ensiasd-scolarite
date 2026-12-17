@@ -1,0 +1,13 @@
+Code_Module,Nom_Module,Code_Filiere,Nom_Filiere,Annee_Academique,Semestre,ID_Professeur,Heures_Cours,Heures_TD,Heures_TP,Ligne_Source
+GI101,Algorithmique 1,GI,Génie Informatique,2025-2026,S1,P001,18,12,10,2
+GI102,Programmation Python,GI,Génie Informatique,2025-2026,S1,P002,12,12,16,3
+GI103,Mathématiques 1,GI,Génie Informatique,2025-2026,S1,P003,20,16,0,4
+GI104,Bases de données 1,GI,Génie Informatique,2025-2026,S1,P004,14,10,14,5
+GI105,Architecture des ordinateurs,GI,Génie Informatique,2025-2026,S1,P005,18,12,4,6
+GI106,Réseaux informatiques 1,GI,Génie Informatique,2025-2026,S1,P006,16,12,6,7
+DS101,Introduction à la science des données,DSIA,Data Science et Intelligence Artificielle,2025-2026,S1,P007,16,10,8,8
+DS102,Statistiques appliquées,DSIA,Data Science et Intelligence Artificielle,2025-2026,S1,P003,18,14,0,9
+DS103,Python pour la data,DSIA,Data Science et Intelligence Artificielle,2025-2026,S1,P002,12,10,18,10
+DS104,Algèbre linéaire,DSIA,Data Science et Intelligence Artificielle,2025-2026,S1,P008,18,16,0,11
+DS105,Visualisation de données,DSIA,Data Science et Intelligence Artificielle,2025-2026,S1,P005,12,8,,12
+DS106,Bases de données pour la data,DSIA,Data Science et Intelligence Artificielle,2025-2026,S1,P004,14,10,14,13

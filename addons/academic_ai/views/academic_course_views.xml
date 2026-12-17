@@ -1,0 +1,19 @@
+<odoo>
+  <record id="view_academic_course_list" model="ir.ui.view">
+    <field name="name">academic.course.list</field><field name="model">academic.course</field>
+    <field name="arch" type="xml"><list><field name="name"/><field name="teacher_id"/><field name="filename"/><field name="state"/><field name="write_date"/></list></field>
+  </record>
+  <record id="view_academic_course_form" model="ir.ui.view">
+    <field name="name">academic.course.form</field><field name="model">academic.course</field>
+    <field name="arch" type="xml"><form><header>
+      <button invisible="state == 'processing'" name="action_extract" type="object" string="Extraire le texte" class="btn-secondary" groups="academic_ai.group_academic_teacher,academic_ai.group_academic_admin,base.group_system"/>
+      <button invisible="state == 'processing'" name="action_generate_summary" type="object" string="Générer un résumé avec Gemini" class="oe_highlight" groups="academic_ai.group_academic_teacher,academic_ai.group_academic_admin,base.group_system"/>
+      <button name="action_refresh_summary" type="object" string="Actualiser le traitement" invisible="state != 'processing'" class="oe_highlight"/>
+      <field name="state" widget="statusbar" statusbar_visible="draft,processing,ready,error"/>
+    </header><sheet><group><group><field name="name"/><field name="teacher_id"/><field name="student_ids" widget="many2many_tags" groups="academic_ai.group_academic_teacher,academic_ai.group_academic_admin"/></group>
+      <group><field name="filename" readonly="1" force_save="1"/><field name="document" filename="filename" widget="binary"/><field name="last_error" string="Erreur de génération" readonly="1" invisible="not last_error"/></group></group>
+      <notebook><page string="Texte extrait"><field name="extracted_text" readonly="1"/></page><page string="Historique"><field name="summary_ids" readonly="1"><list><field name="create_date"/><field name="name"/><field name="model_name"/><field name="state"/></list></field></page></notebook>
+    </sheet></form></field>
+  </record>
+  <record id="action_academic_course" model="ir.actions.act_window"><field name="name">Supports de cours</field><field name="res_model">academic.course</field><field name="view_mode">list,form</field></record>
+</odoo>

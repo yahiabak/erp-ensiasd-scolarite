@@ -1,0 +1,23 @@
+Fichier_source,Ligne_source,Cle_enregistrement,Champ,Valeur_source,Valeur_staging,Traitement,Statut
+Etudiants.xlsx,38,E012,(ligne complète),copie exacte de la ligne 13,,"Écarter une occurrence en double, conserver la première",Corrigé automatiquement
+Etudiants.xlsx,15,E014,Date_Naissance,15/03/2005,2005-03-15,Convertir la date textuelle en date ISO,Corrigé automatiquement
+Professeurs.xlsx,10,P004,(ligne complète),copie exacte de la ligne 5,,"Écarter une occurrence en double, conserver la première",Corrigé automatiquement
+Horaires_Enseignement.xlsx,2,S001,Heure_Debut,9h00,09:00,Normaliser l’heure au format HH:MM,Corrigé automatiquement
+Calendrier_Controles.xlsx,14,CC003,(ligne complète),copie exacte de la ligne 4,,"Écarter une occurrence en double, conserver la première",Corrigé automatiquement
+Calendrier_Controles.xlsx,8,CC007,Date_Controle,25/11/2025,2025-11-25,Convertir la date textuelle en date ISO,Corrigé automatiquement
+Calendrier_Examens.xlsx,9,EX008,Date_Examen,14 janvier 2026,2026-01-14,Convertir la date textuelle en date ISO,Corrigé automatiquement
+Notes.xlsx,218,E002 | GI101 | 2025-2026 | S1,(ligne complète),copie exacte de la ligne 8,,"Écarter une occurrence en double, conserver la première",Corrigé automatiquement
+Notes.xlsx,116,E020 | DS101 | 2025-2026 | S1,Note_Examen_sur_20,"14,5",14.5,Convertir la virgule décimale en valeur numérique,Corrigé automatiquement
+Notes.xlsx,130,E022 | DS103 | 2025-2026 | S1,Note_Examen_sur_20,ABS,,Conserver la note vide; le statut indique l’absence à l’examen,Normalisé sans imputation
+Etudiants.xlsx,8,E007,Telephone,,,Conserver vide; aucune valeur de remplacement n’est justifiée,Valeur manquante à confirmer
+Etudiants.xlsx,20,E019,Email,,,Conserver vide; aucune valeur de remplacement n’est justifiée,Valeur manquante à confirmer
+Professeurs.xlsx,7,P006,Telephone,,,Conserver vide; aucune valeur de remplacement n’est justifiée,Valeur manquante à confirmer
+Modules_Filieres.xlsx,12,DS105,Heures_TP,,,Conserver vide; aucune valeur de remplacement n’est justifiée,Valeur manquante à confirmer
+Horaires_Enseignement.xlsx,7,S006,Salle,,,Conserver vide; aucune valeur de remplacement n’est justifiée,Valeur manquante à confirmer
+Calendrier_Controles.xlsx,6,CC005,Salle,,,Conserver vide; aucune valeur de remplacement n’est justifiée,Valeur manquante à confirmer
+Calendrier_Controles.xlsx,11,CC010,ID_Professeur_Surveillant,,,Conserver vide; aucune valeur de remplacement n’est justifiée,Valeur manquante à confirmer
+Calendrier_Examens.xlsx,9,EX008,ID_Professeur_Surveillant,,,Conserver vide; aucune valeur de remplacement n’est justifiée,Valeur manquante à confirmer
+Notes.xlsx,130,E022 | DS103 | 2025-2026 | S1,Note_Examen_sur_20,,,Conserver vide; le statut indique l’absence à l’examen,Absence connue; aucune note numérique imputée
+Notes.xlsx,130,E022 | DS103 | 2025-2026 | S1,Note_Finale_sur_20,,,Conserver vide; le statut indique l’absence à l’examen,Absence connue; aucune note numérique imputée
+Notes.xlsx,135,E023 | DS102 | 2025-2026 | S1,Note_Controle_sur_20,,,Conserver vide; aucune valeur de remplacement n’est justifiée,Valeur manquante à confirmer
+Notes.xlsx,135,E023 | DS102 | 2025-2026 | S1,Note_Finale_sur_20,,,Conserver vide; aucune valeur de remplacement n’est justifiée,Valeur manquante à confirmer

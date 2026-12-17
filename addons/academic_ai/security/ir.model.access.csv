@@ -1,0 +1,8 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_academic_course_teacher,academic.course teacher,model_academic_course,academic_ai.group_academic_teacher,1,1,1,1
+access_academic_course_admin,academic.course admin,model_academic_course,academic_ai.group_academic_admin,1,1,1,1
+access_academic_course_system_admin,academic.course system admin,model_academic_course,base.group_system,1,1,1,1
+access_academic_summary_teacher,academic.summary teacher,model_academic_summary,academic_ai.group_academic_teacher,1,0,0,0
+access_academic_summary_admin,academic.summary admin,model_academic_summary,academic_ai.group_academic_admin,1,1,1,1
+access_academic_summary_system_admin,academic.summary system admin,model_academic_summary,base.group_system,1,1,1,1
+access_academic_summary_student,academic.summary student,model_academic_summary,academic_ai.group_academic_student,1,0,0,0

@@ -1,0 +1,11 @@
+<odoo>
+  <menuitem id="menu_academic_records_root" name="Données académiques" sequence="50" groups="base.group_system"/>
+  <menuitem id="menu_student_dashboard" name="Tableau de bord" parent="menu_academic_records_root" action="action_student_dashboard" sequence="5" groups="base.group_system"/>
+  <menuitem id="menu_academic_programs" name="Filières" parent="menu_academic_records_root" action="action_academic_program" sequence="10" groups="base.group_system"/>
+  <menuitem id="menu_academic_professors" name="Professeurs" parent="menu_academic_records_root" action="action_academic_professor" sequence="20" groups="base.group_system"/>
+  <menuitem id="menu_academic_students" name="Étudiants" parent="menu_academic_records_root" action="action_academic_student" sequence="30" groups="base.group_system"/>
+  <menuitem id="menu_academic_modules" name="Modules" parent="menu_academic_records_root" action="action_academic_module" sequence="40" groups="base.group_system"/>
+  <menuitem id="menu_academic_schedules" name="Emplois du temps" parent="menu_academic_records_root" action="action_academic_schedule" sequence="50" groups="base.group_system"/>
+  <menuitem id="menu_academic_assessments" name="Contrôles et examens" parent="menu_academic_records_root" action="action_academic_assessment" sequence="60" groups="base.group_system"/>
+  <menuitem id="menu_academic_grades" name="Notes" parent="menu_academic_records_root" action="action_academic_grade" sequence="70" groups="base.group_system"/>
+</odoo>

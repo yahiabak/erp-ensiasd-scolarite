@@ -1,0 +1,19 @@
+<odoo>
+  <record id="cron_process_pending_summaries" model="ir.cron">
+    <field name="name">Academic AI: Process pending summaries</field>
+    <field name="model_id" ref="base.model_ir_cron"/>
+    <field name="state">code</field>
+    <!-- A shared PostgreSQL server may also be polled by Odoo without these addons. -->
+    <field name="code">if 'academic.course' in env:
+    env['academic.course']._cron_process_pending_summaries()
+else:
+    job = env.ref('academic_ai.cron_process_pending_summaries')
+    if env['ir.cron.trigger'].search_count([('cron_id', '=', job.id)]):
+        job._trigger(env.cr.now() + datetime.timedelta(seconds=10))</field>
+    <field name="user_id" ref="base.user_root"/>
+    <field name="interval_number">1</field>
+    <field name="interval_type">minutes</field>
+    <field name="priority">3</field>
+    <field name="active">True</field>
+  </record>
+</odoo>

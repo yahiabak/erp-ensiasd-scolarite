@@ -1,0 +1,37 @@
+Code_Etudiant,Nom,Prenom,Date_Naissance,Email,Telephone,Code_Filiere,Annee_Etude,Groupe,Statut,Ligne_Source
+E001,El Idrissi,Yasmine,2004-01-01,etudiant001@ensiasd.invalid,06 00 00 00 01,GI,1A,1A-GI,Inscrit,2
+E002,Ait Lahcen,Hamza,2005-06-08,etudiant002@ensiasd.invalid,06 00 00 00 02,GI,1A,1A-GI,Inscrit,3
+E003,Bennani,Salma,2006-11-15,etudiant003@ensiasd.invalid,06 00 00 00 03,GI,1A,1A-GI,Inscrit,4
+E004,Berrada,Amine,2004-04-22,etudiant004@ensiasd.invalid,06 00 00 00 04,GI,1A,1A-GI,Inscrit,5
+E005,Ouhajji,Aya,2005-09-02,etudiant005@ensiasd.invalid,06 00 00 00 05,GI,1A,1A-GI,Inscrit,6
+E006,Chafik,Mehdi,2006-02-09,etudiant006@ensiasd.invalid,06 00 00 00 06,GI,1A,1A-GI,Inscrit,7
+E007,Ziani,Nour,2004-07-16,etudiant007@ensiasd.invalid,,GI,1A,1A-GI,Inscrit,8
+E008,El Fassi,Anas,2005-12-23,etudiant008@ensiasd.invalid,06 00 00 00 08,GI,1A,1A-GI,Inscrit,9
+E009,Lahlou,Imane,2006-05-03,etudiant009@ensiasd.invalid,06 00 00 00 09,GI,1A,1A-GI,Inscrit,10
+E010,Amrani,Youssef,2004-10-10,etudiant010@ensiasd.invalid,06 00 00 00 10,GI,1A,1A-GI,Inscrit,11
+E011,Tazi,Meryem,2005-03-17,etudiant011@ensiasd.invalid,06 00 00 00 11,GI,1A,1A-GI,Inscrit,12
+E012,Boukili,Omar,2006-08-24,etudiant012@ensiasd.invalid,06 00 00 00 12,GI,1A,1A-GI,Inscrit,13
+E013,Mernissi,Lina,2004-01-04,etudiant013@ensiasd.invalid,06 00 00 00 13,GI,1A,1A-GI,Inscrit,14
+E014,Alaoui,Zakaria,2005-03-15,etudiant014@ensiasd.invalid,06 00 00 00 14,GI,1A,1A-GI,Inscrit,15
+E015,Kabbaj,Sara,2006-11-18,etudiant015@ensiasd.invalid,06 00 00 00 15,GI,1A,1A-GI,Inscrit,16
+E016,Mouline,Ilyas,2004-04-25,etudiant016@ensiasd.invalid,06 00 00 00 16,GI,1A,1A-GI,Inscrit,17
+E017,Rami,Hiba,2005-09-05,etudiant017@ensiasd.invalid,06 00 00 00 17,GI,1A,1A-GI,Inscrit,18
+E018,El Mansouri,Adam,2006-02-12,etudiant018@ensiasd.invalid,06 00 00 00 18,GI,1A,1A-GI,Inscrit,19
+E019,Belhaj,Kawtar,2004-07-19,,06 00 00 00 19,DSIA,1A,1A-DSIA,Inscrit,20
+E020,Bennis,Rayan,2005-12-26,etudiant020@ensiasd.invalid,06 00 00 00 20,DSIA,1A,1A-DSIA,Inscrit,21
+E021,Ait Omar,Nadia,2006-05-06,etudiant021@ensiasd.invalid,06 00 00 00 21,DSIA,1A,1A-DSIA,Inscrit,22
+E022,Fikri,Ayoub,2004-10-13,etudiant022@ensiasd.invalid,06 00 00 00 22,DSIA,1A,1A-DSIA,Inscrit,23
+E023,Bouzidi,Ghita,2005-03-20,etudiant023@ensiasd.invalid,06 00 00 00 23,DSIA,1A,1A-DSIA,Inscrit,24
+E024,Naciri,Mehdi,2006-08-27,etudiant024@ensiasd.invalid,06 00 00 00 24,DSIA,1A,1A-DSIA,Inscrit,25
+E025,Saidi,Loubna,2004-01-07,etudiant025@ensiasd.invalid,06 00 00 00 25,DSIA,1A,1A-DSIA,Inscrit,26
+E026,Tahiri,Anouar,2005-06-14,etudiant026@ensiasd.invalid,06 00 00 00 26,DSIA,1A,1A-DSIA,Inscrit,27
+E027,Chraibi,Mina,2006-11-21,etudiant027@ensiasd.invalid,06 00 00 00 27,DSIA,1A,1A-DSIA,Inscrit,28
+E028,Bouziane,Reda,2004-04-01,etudiant028@ensiasd.invalid,06 00 00 00 28,DSIA,1A,1A-DSIA,Inscrit,29
+E029,El Khatib,Siham,2005-09-08,etudiant029@ensiasd.invalid,06 00 00 00 29,DSIA,1A,1A-DSIA,Inscrit,30
+E030,Mansour,Othmane,2006-02-15,etudiant030@ensiasd.invalid,06 00 00 00 30,DSIA,1A,1A-DSIA,Inscrit,31
+E031,Jabri,Asmae,2004-07-22,etudiant031@ensiasd.invalid,06 00 00 00 31,DSIA,1A,1A-DSIA,Inscrit,32
+E032,Kadiri,Bilal,2005-12-02,etudiant032@ensiasd.invalid,06 00 00 00 32,DSIA,1A,1A-DSIA,Inscrit,33
+E033,Bouzoubaa,Hanae,2006-05-09,etudiant033@ensiasd.invalid,06 00 00 00 33,DSIA,1A,1A-DSIA,Inscrit,34
+E034,El Malki,Ismail,2004-10-16,etudiant034@ensiasd.invalid,06 00 00 00 34,DSIA,1A,1A-DSIA,Inscrit,35
+E035,Benjelloun,Ikram,2005-03-23,etudiant035@ensiasd.invalid,06 00 00 00 35,DSIA,1A,1A-DSIA,Inscrit,36
+E036,Raji,Soufiane,2006-08-03,etudiant036@ensiasd.invalid,06 00 00 00 36,DSIA,1A,1A-DSIA,Inscrit,37

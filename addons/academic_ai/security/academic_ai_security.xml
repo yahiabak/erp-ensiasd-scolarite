@@ -1,0 +1,68 @@
+<odoo>
+  <record id="module_category_academic_ai" model="ir.module.category">
+    <field name="name">ENSIASD — Résumés IA</field>
+    <field name="sequence">35</field>
+  </record>
+  <record id="privilege_academic_ai" model="res.groups.privilege">
+    <field name="name">Résumés IA</field>
+    <field name="category_id" ref="module_category_academic_ai"/>
+    <field name="sequence">35</field>
+  </record>
+  <record id="group_academic_student" model="res.groups">
+    <field name="name">Étudiant — Résumés de cours</field>
+    <field name="privilege_id" ref="privilege_academic_ai"/>
+    <field name="implied_ids" eval="[(4, ref('base.group_user'))]"/>
+  </record>
+  <record id="group_academic_teacher" model="res.groups">
+    <field name="name">Professeur — Supports et résumés</field>
+    <field name="privilege_id" ref="privilege_academic_ai"/>
+    <field name="implied_ids" eval="[(4, ref('base.group_user'))]"/>
+  </record>
+  <record id="group_academic_admin" model="res.groups">
+    <field name="name">Administrateur — Résumés IA</field>
+    <field name="privilege_id" ref="privilege_academic_ai"/>
+    <field name="implied_ids" eval="[(4, ref('group_academic_teacher')), (4, ref('group_academic_student')), (4, ref('base.group_system'))]"/>
+  </record>
+  <record id="rule_academic_course_teacher" model="ir.rule">
+    <field name="name">Supports propres au professeur</field>
+    <field name="model_id" ref="model_academic_course"/>
+    <field name="groups" eval="[(4, ref('group_academic_teacher'))]"/>
+    <field name="domain_force">[('teacher_id', '=', user.id)]</field>
+  </record>
+  <record id="rule_academic_course_admin" model="ir.rule">
+    <field name="name">Tous les supports pour administrateur IA</field>
+    <field name="model_id" ref="model_academic_course"/>
+    <field name="groups" eval="[(4, ref('group_academic_admin'))]"/>
+    <field name="domain_force">[(1, '=', 1)]</field>
+  </record>
+  <record id="rule_academic_course_system_admin" model="ir.rule">
+    <field name="name">Tous les supports pour les administrateurs système</field>
+    <field name="model_id" ref="model_academic_course"/>
+    <field name="groups" eval="[(4, ref('base.group_system'))]"/>
+    <field name="domain_force">[(1, '=', 1)]</field>
+  </record>
+  <record id="rule_academic_summary_teacher" model="ir.rule">
+    <field name="name">Résumés produits par le professeur</field>
+    <field name="model_id" ref="model_academic_summary"/>
+    <field name="groups" eval="[(4, ref('group_academic_teacher'))]"/>
+    <field name="domain_force">[('teacher_id', '=', user.id)]</field>
+  </record>
+  <record id="rule_academic_summary_student" model="ir.rule">
+    <field name="name">Résumés publiés aux étudiants autorisés</field>
+    <field name="model_id" ref="model_academic_summary"/>
+    <field name="groups" eval="[(4, ref('group_academic_student'))]"/>
+    <field name="domain_force">[('state', '=', 'done'), ('allowed_user_ids', 'in', [user.id])]</field>
+  </record>
+  <record id="rule_academic_summary_admin" model="ir.rule">
+    <field name="name">Tous les résumés pour administrateur IA</field>
+    <field name="model_id" ref="model_academic_summary"/>
+    <field name="groups" eval="[(4, ref('group_academic_admin'))]"/>
+    <field name="domain_force">[(1, '=', 1)]</field>
+  </record>
+  <record id="rule_academic_summary_system_admin" model="ir.rule">
+    <field name="name">Tous les résumés pour les administrateurs système</field>
+    <field name="model_id" ref="model_academic_summary"/>
+    <field name="groups" eval="[(4, ref('base.group_system'))]"/>
+    <field name="domain_force">[(1, '=', 1)]</field>
+  </record>
+</odoo>

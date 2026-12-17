@@ -1,0 +1,95 @@
+<odoo>
+  <record id="view_academic_program_list" model="ir.ui.view">
+    <field name="name">academic.program.list</field>
+    <field name="model">academic.program</field>
+    <field name="arch" type="xml"><list><field name="code"/><field name="name"/><field name="source_file"/><field name="source_row"/></list></field>
+  </record>
+  <record id="view_academic_program_form" model="ir.ui.view">
+    <field name="name">academic.program.form</field>
+    <field name="model">academic.program</field>
+    <field name="arch" type="xml"><form><sheet><group><field name="code"/><field name="name"/><field name="source_file"/><field name="source_row"/></group></sheet></form></field>
+  </record>
+  <record id="view_academic_student_list" model="ir.ui.view">
+    <field name="name">academic.student.list</field>
+    <field name="model">academic.student</field>
+    <field name="arch" type="xml"><list><field name="code"/><field name="name"/><field name="program_id"/><field name="study_year"/><field name="study_group"/><field name="status_source"/></list></field>
+  </record>
+  <record id="view_academic_student_form" model="ir.ui.view">
+    <field name="name">academic.student.form</field>
+    <field name="model">academic.student</field>
+    <field name="arch" type="xml"><form><sheet><group><group><field name="code"/><field name="name"/><field name="last_name"/><field name="first_name"/><field name="birth_date"/></group><group><field name="email"/><field name="phone"/><field name="program_id"/><field name="study_year"/><field name="study_group"/><field name="status_source"/></group></group><group string="Traçabilité source"><field name="source_file"/><field name="source_row"/></group></sheet></form></field>
+  </record>
+  <record id="view_academic_professor_list" model="ir.ui.view">
+    <field name="name">academic.professor.list</field>
+    <field name="model">academic.professor</field>
+    <field name="arch" type="xml"><list><field name="code"/><field name="name"/><field name="email"/><field name="phone"/><field name="specialty"/><field name="status_source"/></list></field>
+  </record>
+  <record id="view_academic_professor_form" model="ir.ui.view">
+    <field name="name">academic.professor.form</field>
+    <field name="model">academic.professor</field>
+    <field name="arch" type="xml"><form><sheet><group><field name="code"/><field name="name"/><field name="last_name"/><field name="first_name"/><field name="email"/><field name="phone"/><field name="specialty"/><field name="modules_source"/><field name="status_source"/></group><group string="Traçabilité source"><field name="source_file"/><field name="source_row"/></group></sheet></form></field>
+  </record>
+  <record id="view_academic_module_list" model="ir.ui.view">
+    <field name="name">academic.module.list</field>
+    <field name="model">academic.module</field>
+    <field name="arch" type="xml"><list><field name="code"/><field name="name"/><field name="program_id"/><field name="professor_id"/><field name="academic_year"/><field name="semester"/><field name="hours_course"/><field name="hours_td"/><field name="hours_tp"/><field name="hours_tp_available"/></list></field>
+  </record>
+  <record id="view_academic_module_form" model="ir.ui.view">
+    <field name="name">academic.module.form</field>
+    <field name="model">academic.module</field>
+    <field name="arch" type="xml"><form><sheet><group><group><field name="code"/><field name="name"/><field name="program_id"/><field name="professor_id"/></group><group><field name="academic_year"/><field name="semester"/><field name="hours_course"/><field name="hours_td"/><field name="hours_tp"/><field name="hours_tp_available"/></group></group><group string="Traçabilité source"><field name="source_file"/><field name="source_row"/></group></sheet></form></field>
+  </record>
+  <record id="view_academic_schedule_list" model="ir.ui.view">
+    <field name="name">academic.schedule.list</field>
+    <field name="model">academic.schedule</field>
+    <field name="arch" type="xml"><list><field name="code"/><field name="day_of_week"/><field name="start_time"/><field name="end_time"/><field name="program_id"/><field name="module_id"/><field name="professor_id"/><field name="room"/><field name="session_type"/><field name="academic_year"/><field name="semester"/></list></field>
+  </record>
+  <record id="view_academic_assessment_list" model="ir.ui.view">
+    <field name="name">academic.assessment.list</field>
+    <field name="model">academic.assessment</field>
+    <field name="arch" type="xml"><list><field name="code"/><field name="assessment_type"/><field name="date"/><field name="start_time"/><field name="end_time"/><field name="program_id"/><field name="module_id"/><field name="professor_id"/><field name="invigilator_id"/><field name="room"/><field name="academic_year"/></list></field>
+  </record>
+  <record id="view_academic_grade_list" model="ir.ui.view">
+    <field name="name">academic.grade.list</field>
+    <field name="model">academic.grade</field>
+    <field name="arch" type="xml"><list><field name="student_id"/><field name="program_id"/><field name="module_id"/><field name="academic_year"/><field name="semester"/><field name="control_grade"/><field name="control_grade_available"/><field name="exam_grade"/><field name="exam_grade_available"/><field name="final_grade"/><field name="final_grade_available"/><field name="status_source"/></list></field>
+  </record>
+  <record id="view_academic_grade_form" model="ir.ui.view">
+    <field name="name">academic.grade.form</field>
+    <field name="model">academic.grade</field>
+    <field name="arch" type="xml"><form><sheet><group><group><field name="legacy_key"/><field name="student_id"/><field name="program_id"/><field name="module_id"/><field name="academic_year"/><field name="semester"/><field name="status_source"/></group><group><field name="control_grade"/><field name="control_grade_available"/><field name="exam_grade"/><field name="exam_grade_available"/><field name="final_grade"/><field name="final_grade_available"/></group></group><group string="Traçabilité source"><field name="source_file"/><field name="source_row"/></group></sheet></form></field>
+  </record>
+
+  <record id="action_academic_program" model="ir.actions.act_window"><field name="name">Filières</field><field name="res_model">academic.program</field><field name="view_mode">list,form</field></record>
+  <record id="action_academic_professor" model="ir.actions.act_window"><field name="name">Professeurs</field><field name="res_model">academic.professor</field><field name="view_mode">list,form</field></record>
+  <record id="action_academic_student" model="ir.actions.act_window"><field name="name">Étudiants</field><field name="res_model">academic.student</field><field name="view_mode">list,form</field></record>
+  <record id="action_academic_module" model="ir.actions.act_window"><field name="name">Modules</field><field name="res_model">academic.module</field><field name="view_mode">list,form</field></record>
+  <record id="action_academic_schedule" model="ir.actions.act_window"><field name="name">Emplois du temps</field><field name="res_model">academic.schedule</field><field name="view_mode">list</field></record>
+  <record id="action_academic_assessment" model="ir.actions.act_window"><field name="name">Contrôles et examens</field><field name="res_model">academic.assessment</field><field name="view_mode">list</field></record>
+  <record id="action_academic_grade" model="ir.actions.act_window"><field name="name">Notes</field><field name="res_model">academic.grade</field><field name="view_mode">list,form</field></record>
+  <record id="view_student_dashboard_graph" model="ir.ui.view">
+    <field name="name">academic.student.graph</field>
+    <field name="model">academic.student</field>
+    <field name="arch" type="xml">
+      <graph string="Effectifs par filière et groupe" type="bar" stacked="1">
+        <field name="program_id" string="Filière"/>
+        <field name="study_group" string="Groupe"/>
+      </graph>
+    </field>
+  </record>
+  <record id="view_student_dashboard_pivot" model="ir.ui.view">
+    <field name="name">academic.student.pivot</field>
+    <field name="model">academic.student</field>
+    <field name="arch" type="xml">
+      <pivot string="Effectifs par filière et groupe">
+        <field name="program_id" type="row" string="Filière"/>
+        <field name="study_group" type="col" string="Groupe"/>
+      </pivot>
+    </field>
+  </record>
+  <record id="action_student_dashboard" model="ir.actions.act_window">
+    <field name="name">Tableau de bord — Effectifs par filière et groupe</field>
+    <field name="res_model">academic.student</field>
+    <field name="view_mode">graph,pivot,list,form</field>
+  </record>
+</odoo>

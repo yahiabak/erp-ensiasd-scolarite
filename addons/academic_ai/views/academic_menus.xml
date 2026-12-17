@@ -1,0 +1,5 @@
+<odoo>
+  <menuitem id="menu_academic_ai_root" name="Résumés IA" sequence="55" groups="academic_ai.group_academic_teacher,academic_ai.group_academic_student,academic_ai.group_academic_admin,base.group_system"/>
+  <menuitem id="menu_academic_course" name="Supports de cours" parent="menu_academic_ai_root" action="action_academic_course" sequence="10" groups="academic_ai.group_academic_teacher,academic_ai.group_academic_admin,base.group_system"/>
+  <menuitem id="menu_academic_summaries" name="Résumés autorisés" parent="menu_academic_ai_root" action="action_academic_summary" sequence="20" groups="academic_ai.group_academic_student,academic_ai.group_academic_teacher,academic_ai.group_academic_admin,base.group_system"/>
+</odoo>
