@@ -109,4 +109,4 @@ Les tests complets des accès professeur/étudiant et la validation finale du mo
 
 ---
 
-**Projet académique — ENSIASD Taroudant | 2026–2027**
+**Projet académique — ENSIASD Taroudant - MGSI S3 | 2026–2027**
